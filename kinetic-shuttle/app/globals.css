@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #006e04;
+  --color-primary-container: #1CC01C;
+  --color-shopee: #EE4D2D;
+  --color-tiktok: #010101;
+  --color-tiktok-pink: #FE2C55;
+  --color-surface: #f7faf8;
+  --color-surface-low: #f1f4f2;
+  --color-border: #E2E8E4;
+  --color-text-primary: #181c1b;
+  --color-text-secondary: #3d4a38;
+  --color-text-muted: #6d7b66;
+
+  --font-headline: var(--font-headline), sans-serif;
+  --font-body: var(--font-body), sans-serif;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
